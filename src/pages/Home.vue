@@ -75,23 +75,23 @@ import { useHead } from '@unhead/vue'
 import StarRating from '../components/StarRating.vue'
 
 useHead({
-  title: 'Warm Tea & Honest Reviews | Cozy Book Reviews by Julia',
+  title: 'Warm Tea & Honest Reviews | Honest Book Reviews & Reading Journal',
   meta: [
     {
       name: 'description',
-      content: 'A calm, text-focused reading experience. Honest book reviews, cozy vibes, and friendly discussions about stories that stay with you.'
+      content: 'Thoughtful, honest book reviews and reading reflections. Discover fiction, romance, fantasy, and memorable stories shared over a warm cup of tea.'
     },
     {
       name: 'keywords',
-      content: 'book reviews, cozy reading, honest reviews, fiction, romance, book blog'
+      content: 'book reviews, reading journal, fiction reviews, romance books, fantasy books, book blog, reading recommendations'
     },
     {
       property: 'og:title',
-      content: 'Warm Tea & Honest Reviews'
+      content: 'Warm Tea & Honest Reviews | Honest Book Reviews & Reading Journal'
     },
     {
       property: 'og:description',
-      content: 'Honest book reviews, cozy vibes, and friendly discussions.'
+      content: 'Thoughtful book reviews, reading reflections, and recommendations for fiction lovers.'
     },
     {
       property: 'og:type',
