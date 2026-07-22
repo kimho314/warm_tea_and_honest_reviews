@@ -83,7 +83,7 @@ useHead({
     },
     {
       name: 'keywords',
-      content: 'book reviews, reading journal, fiction reviews, romance books, fantasy books, book blog, reading recommendations'
+      content: 'book reviews, reading journal, fiction reviews, romance books, fantasy books, book blog, reading recommendations, book worms, book addicts'
     },
     {
       property: 'og:title',
